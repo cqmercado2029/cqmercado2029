@@ -1,0 +1,82 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+    <meta charset="utf-8">
+    <title>Interests</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <style>
+        body{
+            margin: 0;
+            font-family: Fredoka;
+            background: 
+                linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("https://2.bp.blogspot.com/-vEwT5tKmuBI/WypIHHEZZbI/AAAAAAAAA1M/lP1ip85czoIf2Gb3KKlKMfUG4-W1H5CqgCHMYCw/s0/RCO017.jpg");
+        }
+        .ilike {
+            background-color: white;
+            height: 340px;
+            color: black;
+            text-align: center;
+            font-size: 28px;
+            padding: 20px;
+            border-radius: 10px 10px;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+            width: 100%;
+            transition: transform 0.3s ease;
+            outline: none;
+        }
+        .ilike:hover {
+            transform: scale(1.1);
+        }
+        .ilike a {
+            text-decoration: none;
+            color: inherit;
+            outline: none;           
+        }
+        .games {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+            width: 60%;
+            margin: 30px auto;
+        }
+        .games img {
+            height: 160px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+        .games img:hover {
+            transform: scale(1.1);
+        }
+        .centerboy {
+            width: 80%;
+            margin: 40px auto;
+        }
+    </style>
+    </head>
+    <body style="margin: 0;">
+        <div class="centerboy">
+            <div class="ilike">
+                <a href="index.html">
+                i like roblox. my favorite games are just daytona, jailbreak, and saber showdown. (click me to go back home :D)
+                </a>
+            </div>
+            <div class="games">
+                <img src="https://tr.rbxcdn.com/180DAY-295428b8bd92ffb5992d3c0bd778defd/768/432/Image/Webp/noFilter" alt="just daytona">
+                <img src="https://tr.rbxcdn.com/180DAY-cd69b8cd92a4512bca8aad2cb3b826d4/768/432/Image/Webp/noFilter" alt="jailbreak">
+                <img src="https://tr.rbxcdn.com/180DAY-99258af236448067655f8b81200bfcb3/768/432/Image/Webp/noFilter" alt="saber showdown">
+            </div>
+        </div>
+    </body>
+    </html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+    <meta charset="utf-8">
+    <title>Interests</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <style>
+        body{
+            margin: 0;
+            font-family: Fredoka;
+            background: 
+                linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("https://2.bp.blogspot.com/-vEwT5tKmuBI/WypIHHEZZbI/AAAAAAAAA1M/lP1ip85czoIf2Gb3KKlKMfUG4-W1H5CqgCHMYCw/s0/RCO017.jpg");
+        }
+        .myname {
+            background-color: white;
+            height: 340px;
+            color: black;
+            text-align: center;
+            font-size: 28px;
+            padding: 20px;
+            border-radius: 10px 10px;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+            width: 100%;
+            transition: transform 0.3s ease;
+        }
+        .myname a {
+            text-decoration: none;
+            color: inherit;
+            outline: none;           
+        }
+        .myname:hover {
+            transform: scale(1.1);
+        }
+        .interestnirainemerc {
+            width: 100%;
+            display: flex; 
+            gap: 30px;
+            justify-content: center;
+            padding: 20px; 
+        }
+        .leftside {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .leftside img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+            
+        }
+        .rightside {
+            display: grid;
+            gap: 20px;
+        }
+        .centerboy {
+            width: 80%;
+            margin: 40px auto;
+        }
+        .rightside img {
+            width: 100%;
+            height: 340px;
+            min-height: 340px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+        .leftside img:hover, .rightside img:hover {
+            transform: scale(1.1);
+        }
+    </style>
+    </head>
+    <body style="margin: 0;">
+        <div class = centerboy>
+            <div class="myname">
+                <a href="me.html">
+                hi my name is raine :D (click me to know more about me! :D)
+                </a>
+            </div>
+            <div class = interestnirainemerc>
+                <div class="leftside">
+                    <a href="f1.html">
+                    <img src="https://pbs.twimg.com/media/GzHsczCWkAA1zJA.jpg" alt="F1">
+                    </a>
+                    <a href="radiohead.html">
+                    <img src="https://i.redd.it/5u8cxy1908y91.jpg" alt="radiohead">
+                    </a>
+                    <a href="roblox.html">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Nddk4VCgJiElG5Ii8KDNG8z01Gqqqaw46xPBNWQHKb_X6VaA4W4gvD9TEmtJVqEYdRg&usqp=CAU" alt="Roblox">
+                    </a>
+                    <a href="tdf.html">
+                    <img src="https://cdn.mos.cms.futurecdn.net/Yz8x9sXrKVQpy5Vt4AutDJ.jpg" alt="TDF">
+                    </a>
+                </div>
+                <div class="rightside">
+                    <a href="starwars.html">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Star_Wars_Logo.svg" alt="Star Wars">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </body>
